@@ -22,12 +22,12 @@ export default function Courses() {
       <section
         style={{
           borderBottom: "1px solid var(--border)",
-          padding: "5rem 2rem 4rem",
+          padding: "clamp(1.75rem, 4vw, 2.75rem) 2rem",
           backgroundColor: "var(--card)",
         }}
       >
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
-          <p style={{ fontSize: "0.75rem", fontWeight: 500, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--muted-foreground)", marginBottom: "1rem" }}>
+          <p style={{ fontSize: "0.75rem", fontWeight: 500, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--muted-foreground)", marginBottom: "0.5rem" }}>
             Termine
           </p>
           <h1
@@ -35,7 +35,7 @@ export default function Courses() {
               fontFamily: "Fraunces, Georgia, serif",
               fontSize: "clamp(2rem, 4vw, 3rem)",
               fontWeight: 600,
-              marginBottom: "1.25rem",
+              marginBottom: "0.625rem",
             }}
           >
             Kurse
