@@ -158,28 +158,35 @@ export default function Courses() {
                 >
                   {course.title}
                 </h2>
-                <div
-                  style={{
-                    fontSize: "0.875rem",
-                    color: "var(--muted-foreground)",
-                    lineHeight: 1.65,
-                    overflowWrap: "anywhere",
-                    marginBottom: "1rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "0.65rem",
-                  }}
-                >
-                  {(course.longDescription || course.description || "")
-                    .trim()
-                    .split(/\r?\n[\t ]*\r?\n(?:[\t ]*\r?\n)*/)
-                    .filter(Boolean)
-                    .map((paragraph, index) => (
-                      <p key={index} style={{ margin: 0, whiteSpace: "pre-line" }}>
-                        {paragraph.trim()}
-                      </p>
-                    ))}
-                </div>
+                {(course.longDescription?.trim() || course.description?.trim()) && (
+                  <details style={{ marginBottom: "1rem" }}>
+                    <summary style={{ cursor: "pointer", color: "var(--primary)", fontSize: "0.875rem", fontWeight: 500 }}>
+                      Kursbeschreibung
+                    </summary>
+                    <div
+                      style={{
+                        fontSize: "0.875rem",
+                        color: "var(--muted-foreground)",
+                        lineHeight: 1.65,
+                        overflowWrap: "anywhere",
+                        marginTop: "0.65rem",
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "0.65rem",
+                      }}
+                    >
+                      {(course.longDescription?.trim() || course.description || "")
+                        .trim()
+                        .split(/\r?\n[\t ]*\r?\n(?:[\t ]*\r?\n)*/)
+                        .filter(Boolean)
+                        .map((paragraph, index) => (
+                          <p key={index} style={{ margin: 0, whiteSpace: "pre-line" }}>
+                            {paragraph.trim()}
+                          </p>
+                        ))}
+                    </div>
+                  </details>
+                )}
 
                 {/* Meta grid */}
                 <div
