@@ -175,6 +175,7 @@ export default function Courses() {
                   maxWidth: "100%",
                   textAlign: "center",
                   padding: "0.75rem 1.5rem",
+                  borderRadius: "999px",
                   backgroundColor: "var(--primary)",
                   color: "var(--primary-foreground)",
                   fontSize: "0.8125rem",
