@@ -62,13 +62,14 @@ export default function Courses() {
           style={{
             display: "flex",
             flexDirection: "column",
-            gap: "clamp(2.75rem, 6vw, 4rem)",
+            gap: "2rem",
           }}
         >
           {filtered.map(course => (
             <article
               key={course.id}
               id={`kurs-${course.id}`}
+              className="not-first:border-t not-first:border-[var(--border)] not-first:pt-8"
               style={{
                 scrollMarginTop: "7rem",
                 backgroundColor: "var(--background)",
