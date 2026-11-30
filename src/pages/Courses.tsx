@@ -62,7 +62,7 @@ export default function Courses() {
           style={{
             display: "flex",
             flexDirection: "column",
-            gap: "3rem",
+            gap: "clamp(2.75rem, 6vw, 4rem)",
           }}
         >
           {filtered.map(course => (
@@ -72,8 +72,6 @@ export default function Courses() {
               style={{
                 scrollMarginTop: "7rem",
                 backgroundColor: "var(--background)",
-                padding: "2rem 0 0",
-                borderTop: "1px solid var(--border)",
                 minWidth: 0,
                 display: "flex",
                 flexDirection: "column",
@@ -88,8 +86,6 @@ export default function Courses() {
                     letterSpacing: "0.1em",
                     textTransform: "uppercase",
                     color: "var(--accent)",
-                    padding: "0.2rem 0.6rem",
-                    border: "1px solid var(--accent)",
                   }}
                 >
                   {course.level}
@@ -149,8 +145,6 @@ export default function Courses() {
                   display: "grid",
                   gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 180px), 1fr))",
                   gap: "0.625rem 1.25rem",
-                  borderTop: "1px solid var(--border)",
-                  paddingTop: "0.875rem",
                   marginBottom: "1rem",
                   fontSize: "0.8125rem",
                 }}
